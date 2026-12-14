@@ -15,7 +15,8 @@
   <p><i>Building clean, production-ready applications with modern technologies.</i></p>
   
   <p>
-    <a href="https://linkedin.com/inhttps://markos-abebe-b34434456?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.linkedin.com/in/markos-abebe-b34434456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
     <a href="mailto:markabt1221@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://markos-abebe.netlify.app/"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
   </p>
