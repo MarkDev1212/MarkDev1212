@@ -20,9 +20,7 @@
   <a href="https://markos-abebe.netlify.app/"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
 </p>
 
-   <p>
-    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMarkDev1212&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
-  </p>
+ 
 <h2>🚀 My Project: YEGNA POS</h2>
 
 <p>
@@ -97,6 +95,7 @@ I am a Computer Science student, **Full-Stack Software Developer**, and freelanc
 
 ---
 
+
 ## 🐍 My Contribution Snake
 
 <div align="center">
@@ -111,3 +110,7 @@ I am a Computer Science student, **Full-Stack Software Developer**, and freelanc
   <img src="https://github-readme-stats.vercel.app/api?username=MarkDev1212&show_icons=true&theme=tokyonight&v=2" alt="MarkDev1212's GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarkDev1212&theme=tokyonight" alt="MarkDev1212's GitHub Streak" width="48%" />
 </div>
+
+  <p>
+    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMarkDev1212&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
+  </p>
