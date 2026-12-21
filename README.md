@@ -23,8 +23,21 @@
    <p>
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMarkDev1212&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
   </p>
-  <h2> My project</h2>
+<h2>🚀 My Project: YEGNA POS</h2>
+
+<p>
+  🌐 <strong>Live Web Demo:</strong> 
   <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">View Demo of My Mobile App Super Admin Page</a>
+</p>
+
+<h3>📱 Download Mobile App (APK) & User Manual</h3>
+<p>
+  To download the latest <strong>YEGNA POS</strong> mobile app (<code>.apk</code>) and access the complete <strong>User Manual / Guide</strong>, please join our official Telegram channel:
+</p>
+
+<a href="https://t.me/auralabss" target="_blank">
+  <img src="https://shields.io" alt="Join AURA LABS on Telegram" />
+</a>
 
 
 </div>
