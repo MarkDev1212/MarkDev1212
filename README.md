@@ -24,7 +24,8 @@
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMarkDev1212&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
   </p>
   <h2> My project</h2>
-  <a heref="https://yegnapos-superadmin-mark-75f5.vercel.app/" style="💲 color:red">view-demo of my mobile App Super Admin Page</a>
+  <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">View Demo of My Mobile App Super Admin Page</a>
+
 
 </div>
 
