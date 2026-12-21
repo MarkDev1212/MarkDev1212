@@ -27,7 +27,7 @@
 
 <p>
   🌐 <strong>Live Web Demo:</strong> 
-  <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">View Demo of My Mobile App Super Admin Page</a>
+  <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">View Demo</a>
 </p>
 
 <h3>📱 Download Mobile App (APK) & User Manual</h3>
