@@ -35,9 +35,11 @@
   To download the latest <strong>YEGNA POS</strong> mobile app (<code>.apk</code>) and access the complete <strong>User Manual / Guide</strong>, please join our official Telegram channel:
 </p>
 
-<a href="https://t.me/auralabss" target="_blank">
-  <img src="https://shields.io" alt="Join AURA LABS on Telegram" />
+<a href="https://t.me" target="_blank">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Telegram-Join_AURA_LABS-2CA5E0?style=for-the-badge&logo=telegram%20&logoColor=white">
+
 </a>
+
 
 
 </div>
