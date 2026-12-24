@@ -12,13 +12,23 @@
 
   <br/><br/>
 
-  <!-- 3. Subtitle & Social Links -->
-  <p><i>Building clean, production-ready applications with modern technologies.</i></p>
+ <!-- 3. Animated Subtitle & Clickable SVG Social Buttons -->
+  <img src="./tagline.svg" width="100%" alt="Building clean, production-ready applications with modern technologies."/>
+
+  <br/><br/>
 
   <p>
-    <a href="https://www.linkedin.com/in/markos-abebe-b34434456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:markabt1221@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://markos-abebe.netlify.app/"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
+    <a href="https://www.linkedin.com/in/markos-abebe-b34434456" target="_blank">
+      <img src="./btn-linkedin.svg" width="205" alt="LinkedIn"/>
+    </a>
+    &nbsp;&nbsp;
+    <a href="mailto:markabt1221@gmail.com">
+      <img src="./btn-email.svg" width="205" alt="Email"/>
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://markos-abebe.netlify.app/" target="_blank">
+      <img src="./btn-website.svg" width="205" alt="Website"/>
+    </a>
   </p>
 
   <br/>
