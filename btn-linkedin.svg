@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="230" height="52"
+     viewBox="0 0 230 52"
+     role="img"
+     aria-label="LinkedIn">
+  <title>LinkedIn</title>
+
+  <defs>
+    <clipPath id="pill">
+      <rect x="2" y="2" width="226" height="48" rx="24"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#03131d"/>
+      <stop offset="100%" stop-color="#04241e"/>
+    </linearGradient>
+
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-100" y1="0" x2="-10" y2="0">
+      <stop offset="0%" stop-color="#00bfff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00bfff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100;300" dur="3.6s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-10;390" dur="3.6s" begin="0s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="glowsm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .m{font-family:'SFMono-Regular', Consolas, 'Courier New', monospace}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+  </style>
+
+  <g clip-path="url(#pill)">
+    <rect x="2" y="2" width="226" height="48" rx="24" fill="url(#bg)"/>
+    <rect x="2" y="2" width="226" height="48" rx="24" fill="url(#shine)"/>
+
+    <!-- LinkedIn Vector Icon -->
+    <rect x="24" y="15" width="22" height="22" rx="4" fill="none" stroke="#00bfff" stroke-width="1.8"/>
+    <circle cx="30" cy="21" r="1.4" fill="#00bfff"/>
+    <line x1="30" y1="24.2" x2="30" y2="32" stroke="#00bfff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M34.5 32 V24.5 M34.5 27 C34.5 24.2 39.5 24.2 39.5 27 V32"
+          fill="none" stroke="#00bfff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text class="m" x="62" y="31" font-size="15" font-weight="700" letter-spacing="2" fill="#eafff2">
+      LINKEDIN
+    </text>
+    <text class="m pulse" x="192" y="31" font-size="15" font-weight="700" fill="#00bfff" filter="url(#glowsm)">
+      ↗
+    </text>
+  </g>
+
+  <rect x="2" y="2" width="226" height="48" rx="24" fill="none" stroke="#00bfff" stroke-width="1.8" filter="url(#glowsm)">
+    <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
