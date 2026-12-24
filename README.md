@@ -7,9 +7,9 @@
 
   <br/><br/>
 
-  <div align="center">
+  <!-- <div align="center">
   <img src="./header.svg" width="100%" alt="Markos Abebe - Developer Header"/>
-</div>
+</div> -->
 
 <div align="center">
 
