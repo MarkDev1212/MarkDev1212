@@ -7,6 +7,10 @@
 
   <br/><br/>
 
+  <div align="center">
+  <img src="./header.svg" width="100%" alt="Markos Abebe - Developer Header"/>
+</div>
+
   
  <img src="./Images/my_avatar.gif?v=1" width="500" alt="Markos Door Animation" />
   <br/><br/>
