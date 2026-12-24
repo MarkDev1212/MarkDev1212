@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="585" height="260"
+     viewBox="0 0 585 260"
+     role="img"
+     aria-label="SAT Online Service - Live Web Demo">
+  <title>SAT Online Service - Live Web Demo</title>
+
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="585" height="260" rx="16"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020b07"/>
+      <stop offset="55%" stop-color="#042418"/>
+      <stop offset="100%" stop-color="#01090a"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#39ff7a"/>
+      <stop offset="100%" stop-color="#00bfff"/>
+    </linearGradient>
+
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-180" y1="0" x2="-30" y2="0">
+      <stop offset="0%" stop-color="#eafff2"/>
+      <stop offset="40%" stop-color="#eafff2"/>
+      <stop offset="50%" stop-color="#39ff7a"/>
+      <stop offset="60%" stop-color="#eafff2"/>
+      <stop offset="100%" stop-color="#eafff2"/>
+      <animate attributeName="x1" values="-180;560" dur="5s" begin="-1.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-30;710" dur="5s" begin="-1.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="btnShine" gradientUnits="userSpaceOnUse" x1="280" y1="0" x2="360" y2="0">
+      <stop offset="0%" stop-color="#39ff7a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#39ff7a" stop-opacity="0"/>
+      <animate attributeName="x1" values="280;620" dur="3.4s" begin="-1s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="360;700" dur="3.4s" begin="-1s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#39ff7a" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="glowsm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .t{font-family:'Segoe UI', 'Helvetica Neue', Arial, sans-serif}
+    .m{font-family:'SFMono-Regular', Consolas, 'Courier New', monospace}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.28}50%{opacity:1}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="585" height="260" fill="url(#bg)"/>
+    <rect width="585" height="260" fill="url(#grid)"/>
+
+    <!-- Decorative Animated Circuit Top Right -->
+    <g stroke="#39ff7a" stroke-width="1.4" stroke-opacity="0.45" fill="none">
+      <path d="M445 28 L478 52 L518 32 L552 58"/>
+      <path d="M478 52 L495 82 L542 82"/>
+    </g>
+    <circle class="pulse" cx="445" cy="28" r="3" fill="#39ff7a"/>
+    <circle class="pulse" cx="478" cy="52" r="3" fill="#39ff7a" style="animation-delay:-0.5s"/>
+    <circle class="pulse" cx="518" cy="32" r="3" fill="#39ff7a" style="animation-delay:-1s"/>
+    <circle class="pulse" cx="552" cy="58" r="3" fill="#39ff7a" style="animation-delay:-1.5s"/>
+    <circle r="2.2" fill="#eafff2" filter="url(#glowsm)">
+      <animateMotion dur="2.6s" begin="-1.2s" repeatCount="indefinite" path="M445,28 L478,52 L518,32 L552,58"/>
+    </circle>
+
+    <!-- Header Tag -->
+    <circle class="pulse" cx="36" cy="36" r="4" fill="#39ff7a" filter="url(#glowsm)"/>
+    <text class="m" x="48" y="40" font-size="12" font-weight="700" letter-spacing="1.8" fill="#39ff7a">
+      LIVE DEMO  •  PROJECT 03
+    </text>
+
+    <!-- Project Title -->
+    <text class="t" x="30" y="88" font-size="29" font-weight="800" letter-spacing="1.5"
+          fill="url(#shine)" filter="url(#glow)">
+      SAT ONLINE SERVICE
+    </text>
+
+    <!-- Expanding Divider -->
+    <rect x="30" y="104" width="0" height="2" rx="1" fill="url(#accent)">
+      <animate attributeName="width" from="0" to="340" dur="1.2s" fill="freeze"/>
+    </rect>
+
+    <!-- Description -->
+    <text class="m" x="30" y="132" font-size="13.5" fill="#c5ffe4">
+      Modern web-based online service platform
+    </text>
+    <text class="m" x="30" y="152" font-size="13.5" fill="#c5ffe4">
+      built for fast, seamless digital workflows.
+    </text>
+
+    <!-- Tech Stack Pills -->
+    <g transform="translate(30 168)">
+      <rect x="0" y="0" width="108" height="26" rx="13" fill="#042012" stroke="#1c7a40" stroke-width="1.3"/>
+      <circle cx="13" cy="13" r="2.5" fill="#39ff7a"/>
+      <text class="m" x="23" y="17" font-size="12" fill="#d9ffe8">Full-Stack</text>
+
+      <rect x="118" y="0" width="92" height="26" rx="13" fill="#042012" stroke="#1c7a40" stroke-width="1.3"/>
+      <circle cx="131" cy="13" r="2.5" fill="#39ff7a"/>
+      <text class="m" x="141" y="17" font-size="12" fill="#d9ffe8">Web App</text>
+
+      <rect x="220" y="0" width="84" height="26" rx="13" fill="#042012" stroke="#1c7a40" stroke-width="1.3"/>
+      <circle cx="233" cy="13" r="2.5" fill="#39ff7a"/>
+      <text class="m" x="243" y="17" font-size="12" fill="#d9ffe8">Vercel</text>
+    </g>
+
+    <!-- Bottom URL & Live Demo Button -->
+    <text class="m" x="30" y="227" font-size="11.5" fill="#6ee7a8" opacity="0.85">
+      sat-online-services.vercel.app
+    </text>
+
+    <rect x="355" y="203" width="200" height="38" rx="19" fill="#06331b" stroke="#39ff7a" stroke-width="1.8" filter="url(#glowsm)">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="355" y="203" width="200" height="38" rx="19" fill="url(#btnShine)"/>
+    <text class="m" x="455" y="227" text-anchor="middle" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#eafff2">
+      ▶  LIVE DEMO  ↗
+    </text>
+
+    <!-- Bottom Sweeping Light Bar -->
+    <rect x="0" y="256" width="585" height="4" fill="#1c7a40" opacity="0.45"/>
+    <rect x="-140" y="256" width="140" height="4" fill="#39ff7a" filter="url(#glowsm)">
+      <animate attributeName="x" values="-140;585" dur="4.2s" begin="-1.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="3" y="3" width="579" height="254" rx="15" fill="none" stroke="#1c7a40" stroke-opacity="0.8" stroke-width="1.8"/>
+  <g stroke="#39ff7a" stroke-width="2.8" fill="none" filter="url(#glow)">
+    <path d="M3 30V18A15 15 0 0 1 18 3H30"/>
+    <path d="M555 3H567A15 15 0 0 1 582 18V30"/>
+    <path d="M3 230V242A15 15 0 0 0 18 257H30"/>
+    <path d="M555 257H567A15 15 0 0 0 582 242V230"/>
+  </g>
+</svg>
