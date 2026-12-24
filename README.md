@@ -11,6 +11,57 @@
   <img src="./header.svg" width="100%" alt="Markos Abebe - Developer Header"/>
 </div>
 
+<div align="center">
+
+  <!-- 1. Typing Animation -->
+  <a href="https://github.com/MarkDev1212">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Markos+Abebe;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
+  </a>
+
+  <br/><br/>
+
+  <!-- 2. Main Animated Header -->
+  <img src="./header.svg" width="100%" alt="Markos Abebe - Developer Header"/>
+
+  <br/><br/>
+
+  <!-- 3. Subtitle & Social Links -->
+  <p><i>Building clean, production-ready applications with modern technologies.</i></p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/markos-abebe-b34434456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:markabt1221@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://markos-abebe.netlify.app/"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
+  </p>
+
+  <br/>
+
+  <!-- 4. Live Projects & Interactive Demos -->
+  <h2>🚀 Live Projects &amp; Interactive Demos</h2>
+
+  <!-- YEGNA POS (Clickable -> Live Web Demo) -->
+  <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">
+    <img src="./yegna-pos.svg" width="100%" alt="YEGNA POS - Launch Live Web Demo"/>
+  </a>
+
+  <br/><br/>
+
+  <!-- YEGNA POS Mobile APK & User Manual (Clickable -> Telegram) -->
+  <a href="https://t.me/auralabss" target="_blank">
+    <img src="./yegna-apk.svg" width="100%" alt="Download YEGNA POS Mobile App APK & User Manual on Telegram"/>
+  </a>
+
+  <br/><br/>
+
+  <!-- DTU Smart Attendance & SAT Online Service (Clickable -> Live Demos) -->
+  <a href="https://dtu-attendance.infinityfree.io/" target="_blank">
+    <img src="./dtu-attendance.svg" width="48%" alt="DTU Smart Attendance - View Live Demo"/>
+  </a>
+  <a href="https://sat-online-services.vercel.app/" target="_blank">
+    <img src="./sat-online.svg" width="48%" alt="SAT Online Service - View Live Demo"/>
+  </a>
+
+</div>
   
  <!-- <img src="./Images/my_avatar.gif?v=1" width="500" alt="Markos Door Animation" />
   <br/><br/> -->
