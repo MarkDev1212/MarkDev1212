@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="280"
+     viewBox="0 0 1200 280"
+     role="img"
+     aria-label="YEGNA POS - Live Web Demo">
+  <title>YEGNA POS - Live Web Demo</title>
+
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="280" rx="16"/>
+    </clipPath>
+
+    <clipPath id="hudClip">
+      <rect x="770" y="34" width="380" height="140" rx="12"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020b07"/>
+      <stop offset="55%" stop-color="#042418"/>
+      <stop offset="100%" stop-color="#01090a"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#39ff7a"/>
+      <stop offset="100%" stop-color="#00bfff"/>
+    </linearGradient>
+
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-240" y1="0" x2="-40" y2="0">
+      <stop offset="0%" stop-color="#eafff2"/>
+      <stop offset="40%" stop-color="#eafff2"/>
+      <stop offset="50%" stop-color="#39ff7a"/>
+      <stop offset="60%" stop-color="#eafff2"/>
+      <stop offset="100%" stop-color="#eafff2"/>
+      <animate attributeName="x1" values="-240;700" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-40;900" dur="4.8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="btnShine" gradientUnits="userSpaceOnUse" x1="650" y1="0" x2="770" y2="0">
+      <stop offset="0%" stop-color="#39ff7a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#39ff7a" stop-opacity="0"/>
+      <animate attributeName="x1" values="650;1220" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="770;1340" dur="3.2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39ff7a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#39ff7a" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <linearGradient id="chipfade" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="720" y2="0">
+      <stop offset="0%" stop-color="#000"/>
+      <stop offset="7%" stop-color="#fff"/>
+      <stop offset="93%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#000"/>
+    </linearGradient>
+
+    <mask id="chipMask" maskUnits="userSpaceOnUse" x="44" y="176" width="680" height="44">
+      <rect x="44" y="176" width="680" height="44" fill="url(#chipfade)"/>
+    </mask>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#39ff7a" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="glowsm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .t{font-family:'Segoe UI', 'Helvetica Neue', Arial, sans-serif}
+    .m{font-family:'SFMono-Regular', Consolas, 'Courier New', monospace}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.28}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){.pulse{animation:none}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+
+    <!-- Live Status Badge -->
+    <circle class="pulse" cx="56" cy="40" r="4.5" fill="#39ff7a" filter="url(#glowsm)"/>
+    <text class="m" x="70" y="45" font-size="13" font-weight="700" letter-spacing="2" fill="#39ff7a">
+      LIVE PRODUCTION  •  FLAGSHIP PROJECT
+    </text>
+
+    <!-- Project Title -->
+    <text class="t" x="48" y="108" font-size="56" font-weight="800" letter-spacing="4"
+          fill="url(#shine)" filter="url(#glow)">
+      YEGNA POS
+    </text>
+
+    <!-- Subtitle -->
+    <text class="m" x="50" y="140" font-size="17" letter-spacing="0.8" fill="#8affc5">
+      Superadmin Web Dashboard &amp; Mobile Point of Sale System
+    </text>
+
+    <!-- Expanding Divider -->
+    <rect x="50" y="158" width="0" height="2" rx="1" fill="url(#accent)" filter="url(#glowsm)">
+      <animate attributeName="width" from="0" to="640" dur="1.4s"
+               calcMode="spline" keySplines="0.2 0.7 0.2 1" keyTimes="0;1" fill="freeze"/>
+    </rect>
+
+    <!-- Infinite Scrolling Tech Pills -->
+    <g mask="url(#chipMask)">
+      <g transform="translate(0 180)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-776 0"
+                            dur="24s" repeatCount="indefinite"/>
+          <!-- Cycle 1 -->
+          <rect x="48" y="0" width="104" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="62" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="73" y="20" font-size="13" fill="#d9ffe8">Next.js</text>
+
+          <rect x="164" y="0" width="142" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="178" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="189" y="20" font-size="13" fill="#d9ffe8">React Native</text>
+
+          <rect x="318" y="0" width="104" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="332" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="343" y="20" font-size="13" fill="#d9ffe8">Node.js</text>
+
+          <rect x="434" y="0" width="128" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="448" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="459" y="20" font-size="13" fill="#d9ffe8">PostgreSQL</text>
+
+          <rect x="574" y="0" width="98" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="588" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="599" y="20" font-size="13" fill="#d9ffe8">Prisma</text>
+
+          <rect x="684" y="0" width="128" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="698" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="709" y="20" font-size="13" fill="#d9ffe8">TypeScript</text>
+
+          <!-- Cycle 2 -->
+          <rect x="824" y="0" width="104" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="838" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="849" y="20" font-size="13" fill="#d9ffe8">Next.js</text>
+
+          <rect x="940" y="0" width="142" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="954" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="965" y="20" font-size="13" fill="#d9ffe8">React Native</text>
+
+          <rect x="1094" y="0" width="104" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="1108" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="1119" y="20" font-size="13" fill="#d9ffe8">Node.js</text>
+
+          <rect x="1210" y="0" width="128" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="1224" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="1235" y="20" font-size="13" fill="#d9ffe8">PostgreSQL</text>
+
+          <rect x="1350" y="0" width="98" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="1364" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="1375" y="20" font-size="13" fill="#d9ffe8">Prisma</text>
+
+          <rect x="1460" y="0" width="128" height="32" rx="16" fill="#042012" stroke="#1c7a40" stroke-width="1.5"/>
+          <circle cx="1474" cy="16" r="2.8" fill="#39ff7a"/>
+          <text class="m" x="1485" y="20" font-size="13" fill="#d9ffe8">TypeScript</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- URL Hint -->
+    <text class="m" x="50" y="244" font-size="12" letter-spacing="1.5" fill="#6ee7a8" opacity="0.85">
+      yegnapos-superadmin-mark-75f5.vercel.app
+    </text>
+
+    <!-- Right Mini Animated Dashboard HUD -->
+    <rect x="770" y="34" width="380" height="140" rx="12" fill="#03170d" stroke="#1c7a40" stroke-width="1.5"/>
+    <g clip-path="url(#hudClip)">
+      <text class="m" x="788" y="56" font-size="11" fill="#39ff7a" letter-spacing="1.5">POS TELEMETRY // ACTIVE</text>
+      <circle class="pulse" cx="1126" cy="52" r="4" fill="#39ff7a" filter="url(#glowsm)"/>
+      <line x1="785" y1="66" x2="1135" y2="66" stroke="#1c7a40" stroke-width="1" opacity="0.6"/>
+
+      <!-- Animated Analytics Bars -->
+      <g fill="#39ff7a" opacity="0.8">
+        <rect x="795" y="120" width="18" height="38" rx="3">
+          <animate attributeName="height" values="38;64;38" dur="3.1s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="120;94;120" dur="3.1s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="823" y="96" width="18" height="62" rx="3" fill="#00bfff">
+          <animate attributeName="height" values="62;34;62" dur="2.7s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="96;124;96" dur="2.7s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="851" y="108" width="18" height="50" rx="3">
+          <animate attributeName="height" values="50;74;50" dur="3.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="108;84;108" dur="3.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="879" y="88" width="18" height="70" rx="3" fill="#00bfff">
+          <animate attributeName="height" values="70;42;70" dur="2.9s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="88;116;88" dur="2.9s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="907" y="114" width="18" height="44" rx="3">
+          <animate attributeName="height" values="44;68;44" dur="3.3s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="114;90;114" dur="3.3s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Circuit Pulse inside HUD -->
+      <path d="M955 140 L995 102 L1040 124 L1085 88 L1125 110"
+            fill="none" stroke="#39ff7a" stroke-width="2" opacity="0.65"/>
+      <circle cx="955" cy="140" r="3.5" fill="#39ff7a"/>
+      <circle cx="995" cy="102" r="3.5" fill="#39ff7a"/>
+      <circle cx="1040" cy="124" r="3.5" fill="#39ff7a"/>
+      <circle cx="1085" cy="88" r="3.5" fill="#39ff7a"/>
+      <circle cx="1125" cy="110" r="3.5" fill="#39ff7a"/>
+      <circle r="3" fill="#ffffff" filter="url(#glowsm)">
+        <animateMotion dur="2.8s" repeatCount="indefinite"
+                       path="M955,140 L995,102 L1040,124 L1085,88 L1125,110"/>
+      </circle>
+
+      <!-- HUD Scanner Sweep -->
+      <rect x="770" y="34" width="380" height="2" fill="#39ff7a" opacity="0.55">
+        <animate attributeName="y" values="34;174;34" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="770" y="14" width="380" height="20" fill="url(#scanG)">
+        <animate attributeName="y" values="14;154;14" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Glowing Animated LIVE DEMO CTA Button -->
+    <g>
+      <rect x="770" y="192" width="380" height="54" rx="27" fill="#06331b" stroke="#39ff7a" stroke-width="2" filter="url(#glowsm)">
+        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="770" y="192" width="380" height="54" rx="27" fill="url(#btnShine)"/>
+      <text class="m" x="960" y="225" text-anchor="middle" font-size="16" font-weight="700"
+            letter-spacing="2" fill="#eafff2">
+        ▶  LAUNCH LIVE DEMO  ↗
+      </text>
+    </g>
+
+    <!-- Bottom Sweeping Light Bar -->
+    <rect x="0" y="276" width="1200" height="4" fill="#1c7a40" opacity="0.45"/>
+    <rect x="-220" y="276" width="220" height="4" fill="#39ff7a" filter="url(#glowsm)">
+      <animate attributeName="x" values="-220;1200" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Outer Frame & Glowing HUD Corners -->
+  <rect x="3" y="3" width="1194" height="274" rx="15" fill="none" stroke="#1c7a40" stroke-opacity="0.8" stroke-width="2"/>
+  <g stroke="#39ff7a" stroke-width="3" fill="none" filter="url(#glow)">
+    <path d="M3 34V18A15 15 0 0 1 18 3H34"/>
+    <path d="M1166 3H1182A15 15 0 0 1 1197 18V34"/>
+    <path d="M3 246V262A15 15 0 0 0 18 277H34"/>
+    <path d="M1166 277H1182A15 15 0 0 0 1197 262V246"/>
+  </g>
+</svg>
