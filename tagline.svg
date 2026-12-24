@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="68"
+     viewBox="0 0 1200 68"
+     role="img"
+     aria-label="Building clean, production-ready applications with modern technologies.">
+  <title>Building clean, production-ready applications with modern technologies.</title>
+
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="68" rx="14"/>
+    </clipPath>
+
+    <clipPath id="textClip">
+      <rect x="110" y="10" width="0" height="48">
+        <animate attributeName="width" from="0" to="980" begin="0.3s" dur="1.8s"
+                 calcMode="spline" keySplines="0.2 0.7 0.2 1" keyTimes="0;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#020b07"/>
+      <stop offset="50%" stop-color="#042216"/>
+      <stop offset="100%" stop-color="#020b07"/>
+    </linearGradient>
+
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-220" y1="0" x2="-40" y2="0">
+      <stop offset="0%" stop-color="#c5ffe4"/>
+      <stop offset="40%" stop-color="#c5ffe4"/>
+      <stop offset="50%" stop-color="#39ff7a"/>
+      <stop offset="60%" stop-color="#c5ffe4"/>
+      <stop offset="100%" stop-color="#c5ffe4"/>
+      <animate attributeName="x1" values="-220;1150" dur="5.2s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-40;1330" dur="5.2s" begin="2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="glowsm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .m{font-family:'SFMono-Regular', Consolas, 'Courier New', monospace}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="68" fill="url(#bg)"/>
+
+    <!-- Left & Right HUD Brackets -->
+    <g stroke="#39ff7a" stroke-width="2.2" fill="none" opacity="0.8">
+      <path d="M58 18 H44 V50 H58"/>
+      <path d="M1142 18 H1156 V50 H1142"/>
+    </g>
+    <circle class="pulse" cx="82" cy="34" r="4" fill="#39ff7a" filter="url(#glowsm)"/>
+    <circle class="pulse" cx="1118" cy="34" r="4" fill="#39ff7a" filter="url(#glowsm)" style="animation-delay:-1.1s"/>
+
+    <!-- Animated Tagline Text -->
+    <g clip-path="url(#textClip)">
+      <text class="m" x="600" y="40" text-anchor="middle" font-size="17" font-weight="600"
+            letter-spacing="1.2" fill="url(#shine)">
+        Building clean, production-ready applications with modern technologies.
+      </text>
+    </g>
+
+    <!-- Bottom Sweeping Light Bar -->
+    <rect x="0" y="65" width="1200" height="3" fill="#1c7a40" opacity="0.4"/>
+    <rect x="-200" y="65" width="200" height="3" fill="#39ff7a" filter="url(#glowsm)">
+      <animate attributeName="x" values="-200;1200" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="65" rx="13" fill="none" stroke="#1c7a40" stroke-opacity="0.7" stroke-width="1.5"/>
+</svg>
