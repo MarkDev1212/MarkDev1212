@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- <!-- 1. Typing Animation -->
-  <a href="https://github.com/MarkDev1212">
+  <!-- <a href="https://github.com/MarkDev1212">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Markos+Abebe;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
   </a> -->
 
