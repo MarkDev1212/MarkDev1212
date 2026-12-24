@@ -1,18 +1,5 @@
 <div align="center">
 
-  <!-- <!-- 1. Typing Animation -->
-  <!-- <a href="https://github.com/MarkDev1212">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Markos+Abebe;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
-  </a> -->
-
-  <br/><br/>
-
-  <!-- <div align="center">
-  <img src="./header.svg" width="100%" alt="Markos Abebe - Developer Header"/>
-</div> -->
-
-<div align="center">
-
   <!-- 1. Typing Animation -->
   <a href="https://github.com/MarkDev1212">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Markos+Abebe;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
@@ -43,6 +30,11 @@
   <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">
     <img src="./yegna-pos.svg" width="100%" alt="YEGNA POS - Launch Live Web Demo"/>
   </a>
+  <br/>
+  <!-- YEGNA POS GitHub Repo Link -->
+  <a href="https://github.com/MarkDev1212/YegnaPOS-Business-mobile-application-for-boutiques" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=GitHub+Repo&message=MarkDev1212/YegnaPOS-Business-mobile-application-for-boutiques&color=042012&style=for-the-badge&logo=github&logoColor=39ff7a" alt="YEGNA POS Repository"/>
+  </a>
 
   <br/><br/>
 
@@ -53,47 +45,29 @@
 
   <br/><br/>
 
-  <!-- DTU Smart Attendance & SAT Online Service (Clickable -> Live Demos) -->
-  <a href="https://dtu-attendance.infinityfree.io/" target="_blank">
-    <img src="./dtu-attendance.svg" width="48%" alt="DTU Smart Attendance - View Live Demo"/>
-  </a>
-  <a href="https://sat-online-services.vercel.app/" target="_blank">
-    <img src="./sat-online.svg" width="48%" alt="SAT Online Service - View Live Demo"/>
-  </a>
-
-</div>
-  
- <!-- <img src="./Images/my_avatar.gif?v=1" width="500" alt="Markos Door Animation" />
-  <br/><br/> -->
-
-  <!-- 3. Subtitle & Social Links -->
-  <p><i>Building clean, production-ready applications with modern technologies.</i></p>
-
-<p>
-  <a href="https://www.linkedin.com/in/markos-abebe-b34434456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:markabt1221@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://markos-abebe.netlify.app/"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
-</p>
-
- 
-<h2>🚀 My Project: YEGNA POS</h2>
-
-<p>
-  🌐 <strong>Live Web Demo:</strong> 
-  <a href="https://yegnapos-superadmin-mark-75f5.vercel.app/" target="_blank">View Demo</a>
-</p>
-
-<h3>📱 Download Mobile App (APK) & User Manual</h3>
-<p>
-  To download the latest <strong>YEGNA POS</strong> mobile app (<code>.apk</code>) and access the complete <strong>User Manual / Guide</strong>, please join our official Telegram channel:
-</p>
-
-<a href="https://t.me/auralabss" target="_blank">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Telegram-Join_AURA_LABS-2CA5E0?style=for-the-badge&logo=telegram%20&logoColor=white">
-
-</a>
-
-
+  <!-- DTU Smart Attendance & SAT Online Service (Clickable Live Demos + Repo Links Below Each) -->
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://dtu-attendance.infinityfree.io/" target="_blank">
+          <img src="./dtu-attendance.svg" width="100%" alt="DTU Smart Attendance - View Live Demo"/>
+        </a>
+        <br/>
+        <a href="https://github.com/MarkDev1212/smart-attendance-syatem" target="_blank">
+          <img src="https://img.shields.io/static/v1?label=Repo&message=MarkDev1212/smart-attendance-syatem&color=042012&style=for-the-badge&logo=github&logoColor=39ff7a" alt="DTU Smart Attendance GitHub Repo"/>
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://sat-online-services.vercel.app/" target="_blank">
+          <img src="./sat-online.svg" width="100%" alt="SAT Online Service - View Live Demo"/>
+        </a>
+        <br/>
+        <a href="https://github.com/MarkDev1212/SAT-ONLINE-SERVICES-" target="_blank">
+          <img src="https://img.shields.io/static/v1?label=Repo&message=MarkDev1212/SAT-ONLINE-SERVICES-&color=042012&style=for-the-badge&logo=github&logoColor=39ff7a" alt="SAT Online Service GitHub Repo"/>
+        </a>
+      </td>
+    </tr>
+  </table>
 
 </div>
 
@@ -133,23 +107,32 @@ I am a Computer Science student, **Full-Stack Software Developer**, and freelanc
 
 ## 🚀 Featured Projects
 
-### 1. [Smart Attendance System](https://github.com/MarkDev1212/smart-attendance-syatem)
+### 1. [YEGNA POS](https://github.com/MarkDev1212/YegnaPOS-Business-mobile-application-for-boutiques)
+> Full-stack Point of Sale web superadmin dashboard and mobile application for boutiques and businesses.
+- **Tech Stack:** Next.js • React Native • Node.js • PostgreSQL • Prisma • TypeScript
+- 🌐 [Live Web Demo](https://yegnapos-superadmin-mark-75f5.vercel.app/) | 🔗 [View Repository](https://github.com/MarkDev1212/YegnaPOS-Business-mobile-application-for-boutiques)
+
+### 2. [DTU Smart Attendance System](https://github.com/MarkDev1212/smart-attendance-syatem)
 > An automated attendance tracking system designed for educational institutions and management.
 - **Tech Stack:** PHP • MySQL • HTML/CSS
-- 🔗 [View Repository](https://github.com/MarkDev1212/smart-attendance-syatem)
+- 🌐 [Live Demo](https://dtu-attendance.infinityfree.io/) | 🔗 [View Repository](https://github.com/MarkDev1212/smart-attendance-syatem)
 
-### 2. [Academic Staff Satisfaction Survey System](https://github.com/MarkDev1212/Academic-Staff-Satisfaction-Survey-System)
+### 3. [SAT Online Service](https://github.com/MarkDev1212/SAT-ONLINE-SERVICES-)
+> A modern web-based online service platform built for fast and seamless digital workflows.
+- **Tech Stack:** Full-Stack Web App • Vercel
+- 🌐 [Live Demo](https://sat-online-services.vercel.app/) | 🔗 [View Repository](https://github.com/MarkDev1212/SAT-ONLINE-SERVICES-)
+
+### 4. [Academic Staff Satisfaction Survey System](https://github.com/MarkDev1212/Academic-Staff-Satisfaction-Survey-System)
 > A web-based survey system to collect, analyze, and report satisfaction metrics for academic staff.
 - **Tech Stack:** PHP • MySQL • Bootstrap
 - 🔗 [View Repository](https://github.com/MarkDev1212/Academic-Staff-Satisfaction-Survey-System)
 
-### 3. [Apple Home Page Clone](https://github.com/MarkDev1212/Apple_Home_page_clone-project)
+### 5. [Apple Home Page Clone](https://github.com/MarkDev1212/Apple_Home_page_clone-project)
 > A responsive pixel-perfect clone of the official Apple website homepage.
 - **Tech Stack:** HTML • CSS • JavaScript
 - 🔗 [View Repository](https://github.com/MarkDev1212/Apple_Home_page_clone-project)
 
 ---
-
 
 ## 🐍 My Contribution Snake
 
@@ -166,6 +149,8 @@ I am a Computer Science student, **Full-Stack Software Developer**, and freelanc
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarkDev1212&theme=tokyonight" alt="MarkDev1212's GitHub Streak" width="48%" />
 </div>
 
+<div align="center">
   <p>
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMarkDev1212&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
   </p>
+</div>
