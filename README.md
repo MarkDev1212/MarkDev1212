@@ -12,8 +12,8 @@
 </div>
 
   
- <img src="./Images/my_avatar.gif?v=1" width="500" alt="Markos Door Animation" />
-  <br/><br/>
+ <!-- <img src="./Images/my_avatar.gif?v=1" width="500" alt="Markos Door Animation" />
+  <br/><br/> -->
 
   <!-- 3. Subtitle & Social Links -->
   <p><i>Building clean, production-ready applications with modern technologies.</i></p>
