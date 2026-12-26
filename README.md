@@ -86,7 +86,7 @@
 ## 👨‍💻 About Me
 I am a Computer Science student, **Full-Stack Software Developer**, and freelancer focused on building user-friendly and scalable web and mobile applications. I constantly strive to improve my skills and build tools that solve real-world business problems.
 
-- 🔭 **Current Focus:** Flutter, React Native, Next.js, and Full-Stack Web Development.
+- 🔭 **Current Focus:** Flutter,React, React Native, Next.js, and Full-Stack Web Development.
 - 🌱 **Learning:** Advanced System Design and Modern Software Architecture.
 - 💡 **Core Strengths:** End-to-end development, clean UI/UX, and creating real-world digital solutions.
 
