@@ -26,7 +26,7 @@
       <img src="./btn-email.svg" width="205" alt="Email"/>
     </a>
     &nbsp;&nbsp;
-    <a href="https://mark.netlify.appP/" target="_blank">
+    <a href="https://portfolio-of-mine-pi.vercel.app/" target="_blank">
       <img src="./btn-website.svg" width="205" alt="Website"/>
     </a>
   </p>
